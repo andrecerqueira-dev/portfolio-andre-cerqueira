@@ -3,10 +3,6 @@
 
 **Portfólio pessoal desenvolvido para apresentar meus projetos e minha evolução na área de Desenvolvimento Front-End.**
 
-## 📌 Sobre o Projeto
-
-Este projeto apresenta meu portfólio profissional, reunindo projetos desenvolvidos durante minha jornada de aprendizado em Desenvolvimento Front-End.
-
 ## 🚀 Tecnologias Utilizadas
 
 - HTML5
@@ -23,6 +19,7 @@ Este projeto apresenta meu portfólio profissional, reunindo projetos desenvolvi
 
 - Giovanna Nutri
 - Academia Evolux Fitness
+- Elite Clínica Odontológica Especializada
 
 ## 🎯 Objetivo
 
