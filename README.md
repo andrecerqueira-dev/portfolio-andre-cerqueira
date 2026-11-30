@@ -31,3 +31,4 @@ Apresentar meus projetos, demonstrar minhas habilidades e compartilhar minha evo
 
 - GitHub: https://github.com/andrecerqueira-dev
 - LinkedIn: https://www.linkedin.com/in/andrecerqueira12/
+
