@@ -8,6 +8,8 @@
 - HTML5
 - CSS3
 - JavaScript
+- React
+- Node.js
 
 ## 🛠️ Ferramentas
 
@@ -20,6 +22,7 @@
 - Giovanna Nutri
 - Academia Evolux Fitness
 - Elite Clínica Odontológica Especializada
+- Cadastro de Usuários
 
 ## 🎯 Objetivo
 
